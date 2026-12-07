@@ -28,7 +28,7 @@
 <tr>
 <td width="33%" valign="top">
   <h3>Role fit</h3>
-  <p>Full-Stack / Backend Engineer<br />TypeScript · JavaScript · Python · SQL · Java</p>
+  <p>Full-Stack / Backend Engineer<br />TypeScript · JavaScript · Go · Python · SQL · Java</p>
 </td>
 <td width="33%" valign="top">
   <h3>Problem Solving</h3>
